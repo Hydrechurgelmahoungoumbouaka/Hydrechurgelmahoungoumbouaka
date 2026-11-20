@@ -22,7 +22,7 @@
 
 Sou estudante de **Engenharia da Computação na Universidade Federal do Espírito Santo (UFES), Brasil**, apaixonado por engenharia de software, programação e tecnologia.
 
-Meu principal interesse é o **Desenvolvimento Web Full Stack**, área na qual estou continuamente aprimorando minhas habilidades em tecnologias modernas, arquitetura de software e gerenciamento de bancos de dados.
+Meu principal interesse é o **Desenvolvimento Web Full Stack + IA**, área na qual estou continuamente aprimorando minhas habilidades em tecnologias modernas, arquitetura de software e gerenciamento de bancos de dados.
 
 Gosto de resolver problemas técnicos, desenvolver aplicações práticas e aplicar conceitos da ciência da computação a desafios do mundo real.
 
