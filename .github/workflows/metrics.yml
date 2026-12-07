@@ -2,8 +2,8 @@ name: Atualizar Estatísticas do GitHub
 
 on:
   schedule:
-    - cron: "0 */12 * * *" # Atualiza automaticamente a cada 12 horas
-  workflow_dispatch:       # Permite rodar manualmente na aba Actions
+    - cron: "0 */12 * * *"
+  workflow_dispatch:
   push:
     branches: [ "main", "master" ]
 
@@ -17,15 +17,25 @@ jobs:
       - uses: lowlighter/metrics@latest
         with:
           filename: github-metrics.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
+          token: ${{ secrets.METRICS_TOKEN }}
           user: Hydrechurgelmahoungoumbouaka
           template: classic
-          base: header, activity, community, repositories, metadata
+          base: header, activity, repositories
           config_timezone: America/Sao_Paulo
-          config_twemoji: true
           config_display: large
+          config_twemoji: true
+          config_output: svg
           plugin_languages: yes
-          plugin_languages_ignored: html, css, makefile, shell
+          plugin_languages_analysis_timeout: 15
+          plugin_languages_sections: most-used
           plugin_languages_limit: 6
+          plugin_languages_ignored: html, css, makefile, shell
           plugin_isocalendar: yes
           plugin_isocalendar_duration: half-year
+          extras_css: |
+            svg {
+              background-color: #0d1117;
+              border: 1px solid #30363d;
+              border-radius: 10px;
+              padding: 12px;
+            }
