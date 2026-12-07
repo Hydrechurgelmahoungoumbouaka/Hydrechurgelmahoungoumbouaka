@@ -110,11 +110,7 @@ Utilizo projetos acadêmicos e pessoais para fortalecer minhas habilidades em de
 ## 📊 Estatísticas do GitHub
 
 <p align="center">
-  <img src="https://githubusercontent.com" alt="Métricas e Linguagens do GitHub" />
-</p>
-
-<p align="center">
-  <img src="https://demolab.com" alt="Sequência de contribuições no GitHub" />
+  <img src="./github-metrics.svg" alt="Métricas e Linguagens do GitHub" />
 </p>
 
 ---
