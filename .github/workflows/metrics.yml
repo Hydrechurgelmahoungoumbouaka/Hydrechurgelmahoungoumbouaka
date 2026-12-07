@@ -1,0 +1,31 @@
+name: Atualizar Estatísticas do GitHub
+
+on:
+  schedule:
+    - cron: "0 */12 * * *" # Atualiza automaticamente a cada 12 horas
+  workflow_dispatch:       # Permite rodar manualmente na aba Actions
+  push:
+    branches: [ "main", "master" ]
+
+permissions:
+  contents: write
+
+jobs:
+  github-metrics:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: lowlighter/metrics@latest
+        with:
+          filename: github-metrics.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          user: Hydrechurgelmahoungoumbouaka
+          template: classic
+          base: header, activity, community, repositories, metadata
+          config_timezone: America/Sao_Paulo
+          config_twemoji: true
+          config_display: large
+          plugin_languages: yes
+          plugin_languages_ignored: html, css, makefile, shell
+          plugin_languages_limit: 6
+          plugin_isocalendar: yes
+          plugin_isocalendar_duration: half-year
