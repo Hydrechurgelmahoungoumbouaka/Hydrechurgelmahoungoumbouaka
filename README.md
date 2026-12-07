@@ -110,12 +110,11 @@ Utilizo projetos acadêmicos e pessoais para fortalecer minhas habilidades em de
 ## 📊 Estatísticas do GitHub
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Hydrechurgelmahoungoumbouaka&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Estatísticas do GitHub" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hydrechurgelmahoungoumbouaka&layout=compact&theme=tokyonight&hide_border=true" alt="Linguagens mais utilizadas" />
+  <img src="https://githubusercontent.com" alt="Métricas e Linguagens do GitHub" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Hydrechurgelmahoungoumbouaka&theme=tokyonight&hide_border=true" alt="Sequência de contribuições no GitHub" />
+  <img src="https://demolab.com" alt="Sequência de contribuições no GitHub" />
 </p>
 
 ---
