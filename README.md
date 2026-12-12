@@ -132,21 +132,6 @@ Estou aberto a oportunidades nas quais eu possa contribuir, aprender com desenvo
 
 ---
 
-## 🤝 Interesses profissionais
-Tenho interesse nas seguintes áreas:
-
-- Engenharia de Software.
-- Desenvolvimento Full Stack.
-- Desenvolvimento de aplicações Web.
-- Sistemas Back-end e APIs.
-- Modelagem e gerenciamento de bancos de dados.
-- Algoritmos e Estruturas de Dados.
-- Projetos de software colaborativos.
-
-Estou aberto a oportunidades nas quais eu possa contribuir, aprender com desenvolvedores experientes e crescer profissionalmente.
-
----
-
 ## 📬 Vamos nos conectar?
 
 <p align="center">
