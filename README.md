@@ -109,12 +109,14 @@ Utilizo projetos acadêmicos e pessoais para fortalecer minhas habilidades em de
 
 ## 📊 Estatísticas do GitHub
 
-<p align="center">
-  <a href="https://git-wrapped.com">
-    <img src="https://git-wrapped.com" alt="@Hydrechurgelmahoungoumbouaka's GitHub Wrapped 2026" />
-  </a>
-</p>
+<div align="center">
+  <img height="175em" src="https://vercel.app"/>
+  <img height="175em" src="https://vercel.app"/>
+</div>
 
+<div align="center">
+  <img src="https://demolab.com" alt="GitHub Streak" />
+</div>
 ---
 
 ## 🤝 Interesses profissionais
