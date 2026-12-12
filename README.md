@@ -15,7 +15,7 @@
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
   </a>
 </p>
----
+
 
 ## Sobre mim
 
@@ -30,7 +30,7 @@ Gosto de resolver problemas técnicos, desenvolver aplicações práticas e apli
 - 🌱 Atualmente aprendendo tecnologias web modernas e práticas de desenvolvimento de software.
 - 🧠 Interessado em algoritmos, estruturas de dados e engenharia de software.
 - 🤝 Aberto à colaboração, projetos acadêmicos e oportunidades de estágio.
----
+
 ## 🛠️ Competências técnicas
 
 ### Linguagens de programação
@@ -62,7 +62,7 @@ Gosto de resolver problemas técnicos, desenvolver aplicações práticas e apli
 <p>
   <img src="https://skillicons.dev/icons?i=git,github,docker,vscode,linux" />
 </p>
----
+
 ## 📚 Atualmente estudando
 
 Minha jornada de aprendizado está focada em me tornar um desenvolvedor Full Stack completo.
@@ -75,7 +75,7 @@ Minha jornada de aprendizado está focada em me tornar um desenvolvedor Full Sta
 | Estilização | Tailwind CSS |
 | DevOps | Git, Docker |
 | Ciência da Computação | Algoritmos e Estruturas de Dados |
----
+
 ## 🚀 Projetos em destaque
 
 Utilizo projetos acadêmicos e pessoais para fortalecer minhas habilidades em desenvolvimento de software.
@@ -103,7 +103,7 @@ Utilizo projetos acadêmicos e pessoais para fortalecer minhas habilidades em de
 <p align="center">
   <img src="./wrapped-2026.png" alt="Estatísticas do GitHub 2026" width="380" />
 </p>
----
+
 ## 🤝 Interesses profissionais
 Tenho interesse nas seguintes áreas:
 
@@ -116,7 +116,7 @@ Tenho interesse nas seguintes áreas:
 - Projetos de software colaborativos.
 
 Estou aberto a oportunidades nas quais eu possa contribuir, aprender com desenvolvedores experientes e crescer profissionalmente.
----
+
 ## 📬 Vamos nos conectar?
 
 <p align="center">
@@ -133,7 +133,7 @@ Estou aberto a oportunidades nas quais eu possa contribuir, aprender com desenvo
     <img src="https://img.shields.io/badge/Instagram-Siga%20meu%20perfil-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
   </a>
 </p>
----
+
 
 <p align="center">
   <i>"Construindo conhecimento, escrevendo código e criando soluções — um projeto de cada vez."</i>
