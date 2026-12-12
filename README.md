@@ -110,7 +110,10 @@ Utilizo projetos acadêmicos e pessoais para fortalecer minhas habilidades em de
 ## 📊 Estatísticas do GitHub
 
 <p align="center">
-  <img src="./github-metrics.svg" alt="Métricas e Linguagens do GitHub" />
+  <!-- Cole aqui o link ou código Markdown gerado pelo Git Wrapped -->
+  <a href="https://git-wrapped.com">
+    <img src="COLE_AQUI_A_URL_DA_IMAGEM_DO_GIT_WRAPPED" alt="GitHub Wrapped 2026" width="400" />
+  </a>
 </p>
 
 ---
