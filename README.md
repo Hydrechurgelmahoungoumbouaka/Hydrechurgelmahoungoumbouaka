@@ -15,7 +15,6 @@
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
   </a>
 </p>
-
 ---
 
 ## Sobre mim
@@ -31,9 +30,7 @@ Gosto de resolver problemas técnicos, desenvolver aplicações práticas e apli
 - 🌱 Atualmente aprendendo tecnologias web modernas e práticas de desenvolvimento de software.
 - 🧠 Interessado em algoritmos, estruturas de dados e engenharia de software.
 - 🤝 Aberto à colaboração, projetos acadêmicos e oportunidades de estágio.
-
 ---
-
 ## 🛠️ Competências técnicas
 
 ### Linguagens de programação
@@ -65,9 +62,7 @@ Gosto de resolver problemas técnicos, desenvolver aplicações práticas e apli
 <p>
   <img src="https://skillicons.dev/icons?i=git,github,docker,vscode,linux" />
 </p>
-
 ---
-
 ## 📚 Atualmente estudando
 
 Minha jornada de aprendizado está focada em me tornar um desenvolvedor Full Stack completo.
@@ -80,9 +75,7 @@ Minha jornada de aprendizado está focada em me tornar um desenvolvedor Full Sta
 | Estilização | Tailwind CSS |
 | DevOps | Git, Docker |
 | Ciência da Computação | Algoritmos e Estruturas de Dados |
-
 ---
-
 ## 🚀 Projetos em destaque
 
 Utilizo projetos acadêmicos e pessoais para fortalecer minhas habilidades em desenvolvimento de software.
@@ -104,45 +97,13 @@ Utilizo projetos acadêmicos e pessoais para fortalecer minhas habilidades em de
 - Integração entre Front-end, Back-end e bancos de dados.
 
 > Explore meus repositórios para conhecer minhas implementações, códigos-fonte e projetos em desenvolvimento.
-
 ---
-
 ## 📊 Estatísticas do GitHub
 
-name: Update streak stats
-
-on:
-  schedule:
-    - cron: "0 3 * * *" # Run every day at 03:00
-  push:
-    paths:
-      - ".github/workflows/streak-stats.yml" # Run any time this file is modified
-  workflow_dispatch: # Run manually from the Actions tab
-
-jobs:
-  build:
-    runs-on: ubuntu-latest
-    permissions:
-      contents: write
-
-    steps:
-      - uses: actions/checkout@v7
-
-      - name: Generate streak stats
-        uses: DenverCoder1/github-readme-streak-stats@v1
-        with:
-          options: user=${{ github.repository_owner }}&theme=default&disable_animations=true
-          path: profile/streak.svg
-
-      - name: Commit streak stats
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add profile/streak.svg
-          git commit -m "Update streak stats" || exit 0
-          git push
+<p align="center">
+  <img src="./wrapped-2026.png" alt="Estatísticas do GitHub 2026" width="380" />
+</p>
 ---
-
 ## 🤝 Interesses profissionais
 Tenho interesse nas seguintes áreas:
 
@@ -155,9 +116,7 @@ Tenho interesse nas seguintes áreas:
 - Projetos de software colaborativos.
 
 Estou aberto a oportunidades nas quais eu possa contribuir, aprender com desenvolvedores experientes e crescer profissionalmente.
-
 ---
-
 ## 📬 Vamos nos conectar?
 
 <p align="center">
@@ -174,7 +133,6 @@ Estou aberto a oportunidades nas quais eu possa contribuir, aprender com desenvo
     <img src="https://img.shields.io/badge/Instagram-Siga%20meu%20perfil-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
   </a>
 </p>
-
 ---
 
 <p align="center">
