@@ -110,13 +110,14 @@ Utilizo projetos acadêmicos e pessoais para fortalecer minhas habilidades em de
 ## 📊 Estatísticas do GitHub
 
 <div align="center">
-  <img height="175em" src="https://vercel.app"/>
-  <img height="175em" src="https://vercel.app"/>
+  <img height="175em" src="COLE_AQUI_O_LINK_1_COMPLETO" />
+  <img height="175em" src="COLE_AQUI_O_LINK_2_COMPLETO" />
 </div>
 
 <div align="center">
-  <img src="https://demolab.com" alt="GitHub Streak" />
+  <img src="COLE_AQUI_O_LINK_3_COMPLETO" alt="GitHub Streak" />
 </div>
+
 ---
 
 ## 🤝 Interesses profissionais
