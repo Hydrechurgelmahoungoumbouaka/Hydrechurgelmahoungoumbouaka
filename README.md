@@ -109,15 +109,38 @@ Utilizo projetos acadêmicos e pessoais para fortalecer minhas habilidades em de
 
 ## 📊 Estatísticas do GitHub
 
-<div align="center">
-  <img height="175em" src="COLE_AQUI_O_LINK_1_COMPLETO" />
-  <img height="175em" src="COLE_AQUI_O_LINK_2_COMPLETO" />
-</div>
+name: Update streak stats
 
-<div align="center">
-  <img src="COLE_AQUI_O_LINK_3_COMPLETO" alt="GitHub Streak" />
-</div>
+on:
+  schedule:
+    - cron: "0 3 * * *" # Run every day at 03:00
+  push:
+    paths:
+      - ".github/workflows/streak-stats.yml" # Run any time this file is modified
+  workflow_dispatch: # Run manually from the Actions tab
 
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Generate streak stats
+        uses: DenverCoder1/github-readme-streak-stats@v1
+        with:
+          options: user=${{ github.repository_owner }}&theme=default&disable_animations=true
+          path: profile/streak.svg
+
+      - name: Commit streak stats
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add profile/streak.svg
+          git commit -m "Update streak stats" || exit 0
+          git push
 ---
 
 ## 🤝 Interesses profissionais
