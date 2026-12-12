@@ -110,11 +110,25 @@ Utilizo projetos acadêmicos e pessoais para fortalecer minhas habilidades em de
 ## 📊 Estatísticas do GitHub
 
 <p align="center">
-  <!-- Cole aqui o link ou código Markdown gerado pelo Git Wrapped -->
   <a href="https://git-wrapped.com">
-    <img src="COLE_AQUI_A_URL_DA_IMAGEM_DO_GIT_WRAPPED" alt="GitHub Wrapped 2026" width="400" />
+    <img src="https://git-wrapped.com" alt="@Hydrechurgelmahoungoumbouaka's GitHub Wrapped 2026" />
   </a>
 </p>
+
+---
+
+## 🤝 Interesses profissionais
+Tenho interesse nas seguintes áreas:
+
+- Engenharia de Software.
+- Desenvolvimento Full Stack.
+- Desenvolvimento de aplicações Web.
+- Sistemas Back-end e APIs.
+- Modelagem e gerenciamento de bancos de dados.
+- Algoritmos e Estruturas de Dados.
+- Projetos de software colaborativos.
+
+Estou aberto a oportunidades nas quais eu possa contribuir, aprender com desenvolvedores experientes e crescer profissionalmente.
 
 ---
 
