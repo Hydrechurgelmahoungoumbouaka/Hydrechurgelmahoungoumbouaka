@@ -101,7 +101,7 @@ Utilizo projetos acadêmicos e pessoais para fortalecer minhas habilidades em de
 ## 📊 Estatísticas do GitHub
 
 <p align="center">
-  <img src="./wrapped-2026.png" alt="Estatísticas do GitHub 2026" width="380" />
+  <img src="./github-metrics.svg" alt="Métricas e Linguagens do GitHub" />
 </p>
 
 ## 🤝 Interesses profissionais
